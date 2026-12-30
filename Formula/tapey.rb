@@ -3,8 +3,8 @@ class Tapey < Formula
 
   desc "Put a local HTML page online: private, commentable, on your own Cloudflare"
   homepage "https://github.com/feynnon/tapey"
-  url "https://github.com/feynnon/tapey/releases/download/v1.2.0/tapey-1.2.0.tar.gz"
-  sha256 "ca718e14cb7cfa1b43c781bf348d61b3f2aee0837c8c687363b2890da3b2fa04"
+  url "https://github.com/feynnon/tapey/releases/download/v1.2.1/tapey-1.2.1.tar.gz"
+  sha256 "75ef7bc568cb31dae6dc5a0d7653c92042759000545cb223d9e3a24a759ce2c3"
   license "MIT"
 
   uses_from_macos "python"
